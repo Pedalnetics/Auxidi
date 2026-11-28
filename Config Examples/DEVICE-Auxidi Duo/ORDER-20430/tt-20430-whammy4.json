@@ -1,0 +1,232 @@
+{
+  "dateTimeGenerated": "2026-11-28T18:56:50.079Z",
+  "settings": {
+    "midiChannel": 1,
+    "longPressTimeMS": 500,
+    "screenMode": "i2c",
+    "sdaPin": 24,
+    "sclPin": 25,
+    "screenSizePx": [
+      128,
+      32
+    ],
+    "midiThru": true,
+    "statusScreenAddress": "",
+    "statusScreenExpanderIO": 0,
+    "statusScreenExpanderAddress": "",
+    "statusLedNumber": 0,
+    "ledType": "pixel",
+    "pixelPin": 19,
+    "midiInputPin": 1,
+    "midiOutputPin": 0,
+    "gridConfig": {
+      "rows": 1,
+      "cols": 2
+    },
+    "lockCoreConfig": false,
+    "serialDebug": false,
+    "screenLedBehavior": "preload",
+    "previewLedBrightness": 25,
+    "isSimpleMode": false,
+    "statusLedColorFormat": "GRB"
+  },
+  "switches": {
+    "1": {
+      "pinNumber": 6,
+      "ledNumber": 1,
+      "screenAddress": "0x3c",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "position": {
+        "row": 0,
+        "col": 0
+      },
+      "ledColorFormat": "GRB",
+      "screenSdaPin": 24,
+      "screenSclPin": 25,
+      "ledMode": "single"
+    },
+    "2": {
+      "pinNumber": 7,
+      "ledNumber": 2,
+      "screenAddress": "0x3c",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "screenSdaPin": 24,
+      "screenSclPin": 25,
+      "ledColorFormat": "GRB",
+      "position": {
+        "row": 0,
+        "col": 1
+      },
+      "ledMode": "single"
+    }
+  },
+  "pages": [
+    {
+      "pageNumber": 1,
+      "switches": {
+        "1": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Program Change Walker",
+                  "number": "1626",
+                  "midiChannel": 1,
+                  "walkerDirection": "Previous",
+                  "activatePreset": true,
+                  "action": "press",
+                  "useRepeater": false,
+                  "useScreenText": true,
+                  "screenText": "{PCWALKERTEXT}"
+                }
+              ],
+              "id": "dd22e3d7-e228-4c5c-bf33-97323fc53940",
+              "useLightControls": true,
+              "lightRGB": [
+                255,
+                0,
+                0
+              ],
+              "lightBrightness": 5,
+              "ledGroup": null,
+              "executeGlobalCommands": false,
+              "useScreenText": true,
+              "screenText": "{PCWALKERTEXT}"
+            }
+          }
+        },
+        "2": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Program Change Walker",
+                  "number": "1626",
+                  "midiChannel": 1,
+                  "walkerDirection": "Next",
+                  "activatePreset": true,
+                  "action": "press",
+                  "useRepeater": false,
+                  "useScreenText": true,
+                  "screenText": "{PCWALKERTEXT}"
+                }
+              ],
+              "id": "f12aaead-b95c-4386-8c0d-07426f9d7eda",
+              "useLightControls": true,
+              "lightRGB": [
+                0,
+                42,
+                255
+              ],
+              "lightBrightness": 5,
+              "ledGroup": null,
+              "executeGlobalCommands": false,
+              "useScreenText": true,
+              "screenText": "{PCWALKERTEXT}"
+            }
+          }
+        }
+      },
+      "isGlobal": false,
+      "name": "Bypass Walker",
+      "statusText": "",
+      "lightRGB": [
+        238,
+        255,
+        0
+      ],
+      "lightBrightness": 5
+    }
+  ],
+  "sequences": {},
+  "midiChannelDevices": {
+    "1": {
+      "name": "Whammy (chart 1-based)",
+      "pcOffset": true
+    }
+  },
+  "midiInputMappings": [],
+  "ledColorPresets": [],
+  "sysexMessages": {},
+  "virtualSwitches": {},
+  "name": "Auxidi Duo - Whammy Bypass Walker",
+  "description": "One page; Previous / Next; bypass chart PCs 18-34; MIDI channel 1; saved selection. See accompanying README for first-use behavior.",
+  "pcWalkerSequences": {
+    "1626": {
+      "name": "Whammy Bypass 18-34",
+      "saveIndexAcrossBoots": true,
+      "entries": [
+        {
+          "pcNumber": 18,
+          "pcText": "Shallow"
+        },
+        {
+          "pcNumber": 19,
+          "pcText": "Deep"
+        },
+        {
+          "pcNumber": 20,
+          "pcText": "+2 octaves"
+        },
+        {
+          "pcNumber": 21,
+          "pcText": "+1 octave"
+        },
+        {
+          "pcNumber": 22,
+          "pcText": "-1 octave"
+        },
+        {
+          "pcNumber": 23,
+          "pcText": "-2 octaves"
+        },
+        {
+          "pcNumber": 24,
+          "pcText": "Dive Bomb"
+        },
+        {
+          "pcNumber": 25,
+          "pcText": "Drop Tune"
+        },
+        {
+          "pcNumber": 26,
+          "pcText": "-1 oct/+1 oct"
+        },
+        {
+          "pcNumber": 27,
+          "pcText": "-5th/-4th"
+        },
+        {
+          "pcNumber": 28,
+          "pcText": "-4th/-3rd"
+        },
+        {
+          "pcNumber": 29,
+          "pcText": "+5th/+7th"
+        },
+        {
+          "pcNumber": 30,
+          "pcText": "+5th/+6th"
+        },
+        {
+          "pcNumber": 31,
+          "pcText": "+4th/+5th"
+        },
+        {
+          "pcNumber": 32,
+          "pcText": "+3rd/+4th"
+        },
+        {
+          "pcNumber": 33,
+          "pcText": "flat 3rd/3rd"
+        },
+        {
+          "pcNumber": 34,
+          "pcText": "+2nd/+3rd"
+        }
+      ]
+    }
+  }
+}
