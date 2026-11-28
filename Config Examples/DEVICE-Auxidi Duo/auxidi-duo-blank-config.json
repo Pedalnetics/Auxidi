@@ -1,5 +1,5 @@
 {
-  "dateTimeGenerated": "2026-02-03T16:27:53.206Z",
+  "dateTimeGenerated": "2026-11-28T18:56:50.079Z",
   "settings": {
     "midiChannel": 1,
     "longPressTimeMS": 500,
@@ -34,7 +34,7 @@
     "1": {
       "pinNumber": 6,
       "ledNumber": 1,
-      "screenAddress": "0x3c",
+      "screenAddress": "",
       "expanderIO": null,
       "expanderAddress": "",
       "position": {
@@ -43,12 +43,13 @@
       },
       "ledColorFormat": "GRB",
       "screenSdaPin": null,
-      "screenSclPin": null
+      "screenSclPin": null,
+      "ledMode": "single"
     },
     "2": {
       "pinNumber": 7,
       "ledNumber": 2,
-      "screenAddress": "0x3c",
+      "screenAddress": "",
       "expanderIO": null,
       "expanderAddress": "",
       "screenSdaPin": null,
@@ -57,7 +58,8 @@
       "position": {
         "row": 0,
         "col": 1
-      }
+      },
+      "ledMode": "single"
     }
   },
   "pages": [
@@ -74,7 +76,7 @@
                   "action": "press"
                 }
               ],
-              "id": "6e52e864-fa6f-412e-8f94-83fb57bb2b65"
+              "id": "ce67d330-4f50-4ff2-b19a-5787ddce4a41"
             }
           }
         }
@@ -90,13 +92,14 @@
               "commands": [
                 {
                   "id": "f6e39967-0e51-4643-80d0-c00461d4f8dd",
+                  "midiChannel": 1,
                   "commandClass": "Control Change",
                   "number": "1",
                   "value": "0",
                   "action": "press"
                 }
               ],
-              "id": "98734eb0-fec7-4067-82ce-67fbc28a60f9",
+              "id": "dd22e3d7-e228-4c5c-bf33-97323fc53940",
               "useLightControls": true,
               "lightRGB": [
                 255,
@@ -123,7 +126,7 @@
                   "notes": "Next Preset"
                 }
               ],
-              "id": "c441fdad-75eb-4b68-a08e-c71b19b8a93d",
+              "id": "f12aaead-b95c-4386-8c0d-07426f9d7eda",
               "useLightControls": true,
               "lightRGB": [
                 0,
@@ -156,13 +159,14 @@
               "commands": [
                 {
                   "id": "f6e39967-0e51-4643-80d0-c00461d4f8dd",
+                  "midiChannel": 1,
                   "commandClass": "Control Change",
                   "number": "3",
                   "value": "0",
                   "action": "press"
                 }
               ],
-              "id": "98734eb0-fec7-4067-82ce-67fbc28a60f9",
+              "id": "84b89b8f-3d5a-4458-95c4-f15aa91d8732",
               "useLightControls": true,
               "lightRGB": [
                 43,
@@ -189,7 +193,7 @@
                   "notes": "Next Preset"
                 }
               ],
-              "id": "c441fdad-75eb-4b68-a08e-c71b19b8a93d",
+              "id": "0ee342b5-ebe6-47cb-928f-a90bdba71858",
               "useLightControls": true,
               "lightRGB": [
                 152,
@@ -215,8 +219,11 @@
     }
   ],
   "sequences": {},
-  "pcWalkerSequences": {},
+  "pcSequencerSequences": {},
   "midiChannelDevices": {},
+  "midiInputMappings": [],
+  "ledColorPresets": [],
+  "sysexMessages": {},
   "virtualSwitches": {
     "VirtSW1": {
       "switch1Id": "1",
