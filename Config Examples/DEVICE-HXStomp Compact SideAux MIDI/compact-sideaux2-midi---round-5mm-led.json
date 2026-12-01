@@ -1,5 +1,5 @@
 {
-  "dateTimeGenerated": "2026-02-08T02:07:57.237Z",
+  "dateTimeGenerated": "2026-12-01T15:59:21.516Z",
   "settings": {
     "midiChannel": 1,
     "longPressTimeMS": 500,
@@ -41,7 +41,8 @@
         "row": 0,
         "col": 0
       },
-      "ledColorFormat": "GRB"
+      "ledColorFormat": "GRB",
+      "ledMode": "single"
     },
     "2": {
       "pinNumber": 7,
@@ -53,7 +54,8 @@
         "row": 0,
         "col": 1
       },
-      "ledColorFormat": "GRB"
+      "ledColorFormat": "GRB",
+      "ledMode": "single"
     }
   },
   "pages": [
@@ -74,10 +76,11 @@
                   "midiChannel": 1,
                   "commandClass": "Control Change",
                   "number": "1",
+                  "value": "127",
                   "action": "press"
                 }
               ],
-              "id": "87e035b6-9c8d-49db-9702-ac926afe78c4",
+              "id": "6860c714-f17b-4f52-ad98-5f1d82467a04",
               "useLightControls": true,
               "lightRGB": [
                 255,
@@ -103,7 +106,7 @@
                   "action": "press"
                 }
               ],
-              "id": "f1913c9a-894d-4d88-9f9d-240e5e1ee953",
+              "id": "404809bf-8a89-4db1-a428-7e6e2c44af68",
               "useLightControls": true,
               "lightRGB": [
                 0,
@@ -129,7 +132,7 @@
                   "action": "press"
                 }
               ],
-              "id": "9090d214-fa26-4f93-9c6c-31adea28adfc",
+              "id": "77f3d168-b4b9-45f8-be9a-7dcc292f1001",
               "executeGlobalCommands": false
             }
           }
@@ -145,8 +148,11 @@
     }
   ],
   "sequences": {},
-  "pcWalkerSequences": {},
+  "pcSequencerSequences": {},
   "midiChannelDevices": {},
+  "midiInputMappings": [],
+  "ledColorPresets": [],
+  "sysexMessages": {},
   "virtualSwitches": {
     "VirtSW1": {
       "switch1Id": "1",
