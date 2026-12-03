@@ -261,5 +261,6 @@
   "sequences": {},
   "midiChannelDevices": {},
   "name": "Strymon SideMIDI x3",
-  "description": "A small MIDI controller that sits next to your Strymon Cloudburst-sided pedals"
+  "description": "A small MIDI controller that sits next to your Strymon Cloudburst-sided pedals",
+  "pcSequencerSequences": {}
 }

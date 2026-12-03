@@ -74,7 +74,8 @@
                   "midiChannel": 1,
                   "commandClass": "Control Change",
                   "number": "1",
-                  "action": "press"
+                  "action": "press",
+                  "value": 0
                 }
               ],
               "id": "2caa6f41-8032-4081-b3fd-88685be97ce4",

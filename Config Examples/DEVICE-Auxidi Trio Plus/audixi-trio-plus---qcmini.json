@@ -87,7 +87,8 @@
                   "number": "1",
                   "walkerDirection": "Previous",
                   "activatePreset": true,
-                  "action": "press"
+                  "action": "press",
+                  "midiChannel": 1
                 },
                 {
                   "id": "69da4d78-96fa-432f-9d51-4e5e3891640b",

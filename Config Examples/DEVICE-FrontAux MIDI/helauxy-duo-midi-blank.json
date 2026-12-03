@@ -66,5 +66,7 @@
   ],
   "sequences": {},
   "name": "Helauxy Duo MIDI blank",
-  "description": "This is a blank config for the Helauxy Duo MIDI"
+  "description": "This is a blank config for the Helauxy Duo MIDI",
+  "pcSequencerSequences": {},
+  "midiChannelDevices": {}
 }

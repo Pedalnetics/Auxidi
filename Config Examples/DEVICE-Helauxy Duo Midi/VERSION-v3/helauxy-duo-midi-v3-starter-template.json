@@ -118,7 +118,8 @@
                   "useRepeater": true,
                   "repeaterStartDelayMs": 1000,
                   "repeaterIntervalMs": 500,
-                  "action": "longPress"
+                  "action": "longPress",
+                  "value": 0
                 }
               ],
               "id": "d6aabe0a-fb09-458e-9f14-18e444143a63",
@@ -153,7 +154,8 @@
                   "useRepeater": true,
                   "repeaterStartDelayMs": 1000,
                   "repeaterIntervalMs": 500,
-                  "action": "longPress"
+                  "action": "longPress",
+                  "midiChannel": 1
                 }
               ],
               "id": "99fea6df-90e1-499f-9ff0-3ed44a4cbf68",

@@ -99,5 +99,7 @@
   ],
   "sequences": {},
   "name": "FrontAux MIDI 3 Blank Config with TRS",
-  "description": "This blank config is for our newer version of FrontAux3 MIDI controllers with LED lights and a 1/4\" jack on the right side"
+  "description": "This blank config is for our newer version of FrontAux3 MIDI controllers with LED lights and a 1/4\" jack on the right side",
+  "pcSequencerSequences": {},
+  "midiChannelDevices": {}
 }

@@ -88,68 +88,6 @@
               "executeGlobalCommands": false
             }
           }
-        },
-        "2": {
-          "Steps": {
-            "1": {
-              "commands": [
-                {
-                  "id": "69ada644-520a-4d04-8068-33d4ff75ee9d",
-                  "midiChannel": 1,
-                  "commandClass": "Program Change",
-                  "number": "2",
-                  "action": "release"
-                },
-                {
-                  "id": "cab0d2da-e2e8-4116-972b-0573960a4518",
-                  "midiChannel": 1,
-                  "commandClass": "Control Change",
-                  "number": "2",
-                  "useRepeater": true,
-                  "repeaterStartDelayMs": 1000,
-                  "repeaterIntervalMs": 500,
-                  "action": "longPress"
-                }
-              ],
-              "id": "3e9cfad2-bc43-43ee-af39-52f33446b813",
-              "useLightControls": true,
-              "lightRGB": [
-                0,
-                0,
-                255
-              ],
-              "lightBrightness": 25,
-              "ledGroup": null,
-              "executeGlobalCommands": false
-            }
-          }
-        },
-        "VirtSW1": {
-          "Steps": {
-            "1": {
-              "commands": [
-                {
-                  "id": "5a2e50c0-26fe-42fd-bb39-852490ed70c1",
-                  "midiChannel": 1,
-                  "commandClass": "Program Change",
-                  "number": "3",
-                  "action": "release"
-                },
-                {
-                  "id": "7df96005-de2c-49b8-9c11-019c86218ab1",
-                  "commandClass": "Control Change",
-                  "number": "3",
-                  "value": "0",
-                  "useRepeater": true,
-                  "repeaterStartDelayMs": 1000,
-                  "repeaterIntervalMs": 500,
-                  "action": "longPress"
-                }
-              ],
-              "id": "7c400e8e-b753-43da-9396-0c61cd941c30",
-              "executeGlobalCommands": false
-            }
-          }
         }
       },
       "isGlobal": false,
@@ -164,12 +102,6 @@
   "sequences": {},
   "pcWalkerSequences": {},
   "midiChannelDevices": {},
-  "virtualSwitches": {
-    "VirtSW1": {
-      "virtualSwitchNumber": 1,
-      "doublePressVarianceMs": 250
-    }
-  },
   "name": "Auxidi Solo Mini QuadCortex",
   "description": "A basic button that opens Gig View with a press, and closes gig view with a long press"
 }

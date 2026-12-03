@@ -347,5 +347,7 @@
     }
   },
   "name": "FrontAux 3 MIDI Example",
-  "description": "An example configuration for the FrontAux MIDI controller, with 3 pages of commands including sequence usage to change footswitch modes"
+  "description": "An example configuration for the FrontAux MIDI controller, with 3 pages of commands including sequence usage to change footswitch modes",
+  "pcSequencerSequences": {},
+  "midiChannelDevices": {}
 }

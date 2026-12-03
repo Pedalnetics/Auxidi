@@ -146,5 +146,6 @@
   "sequences": {},
   "midiChannelDevices": {},
   "name": "mh_13504",
-  "description": "Ordered config for MH, Order# 13504"
+  "description": "Ordered config for MH, Order# 13504",
+  "pcSequencerSequences": {}
 }

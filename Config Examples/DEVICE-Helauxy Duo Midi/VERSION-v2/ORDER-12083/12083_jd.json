@@ -318,5 +318,6 @@
     "1": "HXStomp"
   },
   "name": "12083_JD",
-  "description": "Sample config for JD, order 12083"
+  "description": "Sample config for JD, order 12083",
+  "pcSequencerSequences": {}
 }

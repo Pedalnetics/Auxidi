@@ -77,5 +77,7 @@
   ],
   "sequences": {},
   "name": "FrontAux MIDI 3 Blank Config",
-  "description": "A blank slate with all the switches and pins properly set, for you to build your MIDI config ontop of"
+  "description": "A blank slate with all the switches and pins properly set, for you to build your MIDI config ontop of",
+  "pcSequencerSequences": {},
+  "midiChannelDevices": {}
 }

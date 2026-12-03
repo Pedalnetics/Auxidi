@@ -79,7 +79,8 @@
                   "number": "1",
                   "walkerDirection": "Previous",
                   "activatePreset": false,
-                  "action": "release"
+                  "action": "release",
+                  "midiChannel": 1
                 },
                 {
                   "id": "caa08cb0-ee5a-4f2d-ae6e-459b78148108",
@@ -211,7 +212,9 @@
   "virtualSwitches": {
     "VirtSW1": {
       "virtualSwitchNumber": 1,
-      "doublePressVarianceMs": 250
+      "doublePressVarianceMs": 250,
+      "switch1Id": "1",
+      "switch2Id": "2"
     }
   },
   "name": "Auxidi Duo Preset Walker",
