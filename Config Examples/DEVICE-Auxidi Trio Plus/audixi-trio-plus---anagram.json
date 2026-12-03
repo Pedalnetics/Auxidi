@@ -1,5 +1,5 @@
 {
-  "dateTimeGenerated": "2026-04-02T01:00:29.626Z",
+  "dateTimeGenerated": "2026-12-03T16:21:15.462Z",
   "settings": {
     "midiChannel": 1,
     "longPressTimeMS": 500,
@@ -41,7 +41,8 @@
         "row": 0,
         "col": 0
       },
-      "ledColorFormat": "GRB"
+      "ledColorFormat": "GRB",
+      "ledMode": "single"
     },
     "2": {
       "pinNumber": 7,
@@ -53,7 +54,8 @@
         "row": 0,
         "col": 1
       },
-      "ledColorFormat": "GRB"
+      "ledColorFormat": "GRB",
+      "ledMode": "single"
     },
     "3": {
       "pinNumber": 8,
@@ -65,7 +67,8 @@
         "row": 0,
         "col": 2
       },
-      "ledColorFormat": "GRB"
+      "ledColorFormat": "GRB",
+      "ledMode": "single"
     }
   },
   "pages": [
@@ -82,7 +85,7 @@
                   "action": "press"
                 }
               ],
-              "id": "d8c32c60-b727-4e7e-bd05-96e3b2960ad0"
+              "id": "876e6d77-c05c-45ed-94b9-e3f388d973e3"
             }
           }
         },
@@ -96,7 +99,7 @@
                   "action": "press"
                 }
               ],
-              "id": "3e731cf9-5efb-4483-b78a-fc17e337cd19"
+              "id": "2446ac68-b0b2-4194-8e18-80df268cc9ad"
             }
           }
         }
@@ -117,20 +120,9 @@
                   "number": "106",
                   "value": "1",
                   "action": "press"
-                },
-                {
-                  "id": "6ba0a343-6fa8-4546-bcaf-f749e8f987d7",
-                  "midiChannel": 1,
-                  "commandClass": "Control Change",
-                  "number": "106",
-                  "value": "1",
-                  "useRepeater": true,
-                  "repeaterStartDelayMs": 1000,
-                  "repeaterIntervalMs": 500,
-                  "action": "longPress"
                 }
               ],
-              "id": "0426c8bf-0a8b-4e87-8d0f-6a1239825ef8",
+              "id": "7a232099-a347-44fe-ae78-14454cac2612",
               "useScreenText": true,
               "screenText": "Preset Down",
               "useLightControls": true,
@@ -157,7 +149,7 @@
                   "action": "press"
                 }
               ],
-              "id": "14aae000-7fc6-42ff-bec5-4bef55e599db",
+              "id": "10257c5e-3a28-4d43-80f6-45b693420311",
               "useScreenText": true,
               "screenText": "Mode",
               "useLightControls": true,
@@ -196,7 +188,7 @@
                   "action": "longPress"
                 }
               ],
-              "id": "3e373491-5b7a-4207-9ed8-f5dfd89a39e2",
+              "id": "2a150ebe-4619-4b9b-a0a7-a65990e1103d",
               "useScreenText": true,
               "screenText": "Preset Up",
               "useLightControls": true,
@@ -239,7 +231,7 @@
                   "notes": "Tuner"
                 }
               ],
-              "id": "21dde4e1-fc21-4d05-ae2c-457842304ae3",
+              "id": "99ff85a2-a342-4b4e-a2f4-0f7141888e98",
               "useScreenText": true,
               "screenText": "Tuner",
               "executeGlobalCommands": false
@@ -260,7 +252,7 @@
                   "notes": "Previous Scene"
                 }
               ],
-              "id": "bd7564ea-767d-4eab-9f12-4bf3c2382a88",
+              "id": "35d4e1f0-64a4-4981-8b10-5fad9c35ec76",
               "useScreenText": true,
               "screenText": "Prev Scene",
               "executeGlobalCommands": false
@@ -281,7 +273,7 @@
                   "notes": "Next scene"
                 }
               ],
-              "id": "e5543507-9ff6-4045-b8b7-92213922ca6a",
+              "id": "e44f580b-7420-44de-bd0e-e6b4f68c5f9d",
               "useScreenText": true,
               "screenText": "Next Scene",
               "executeGlobalCommands": false
@@ -315,7 +307,7 @@
                   "notes": "Scene A"
                 }
               ],
-              "id": "c83a3ab9-ebc5-42f4-8e5f-e9e07a8af32b",
+              "id": "0270a427-dc08-4f18-9923-753f987c103f",
               "useScreenText": true,
               "screenText": "A",
               "useLightControls": true,
@@ -344,7 +336,7 @@
                   "notes": "Scene B"
                 }
               ],
-              "id": "0db3d844-62ff-4ce8-9871-ff8f5f426d48",
+              "id": "8c71de34-40e3-4675-9903-7f9dec1bc5ad",
               "useScreenText": true,
               "screenText": "B",
               "useLightControls": true,
@@ -373,7 +365,7 @@
                   "notes": "Scene C"
                 }
               ],
-              "id": "18867e20-0a4f-4d77-8db1-10e6b539b653",
+              "id": "bcd49d08-355f-4d4b-b8da-194d622484cd",
               "useScreenText": true,
               "screenText": "C",
               "useLightControls": true,
@@ -408,14 +400,14 @@
               "rampRateMs": 1000,
               "id": "c8b1e8e5-31a7-4b79-a39c-167fe6c7e8da",
               "notes": "Preset Mode",
-              "useScreenText": true,
-              "screenText": "Preset Mode",
+              "useScreenText": false,
+              "screenText": "",
               "useLightControls": false,
               "useRepeater": false
             }
           ],
-          "screenText": "",
-          "useScreenText": false,
+          "screenText": "Preset Mode",
+          "useScreenText": true,
           "useLightControls": false,
           "lightRGB": [
             255,
@@ -436,14 +428,14 @@
               "rampRateMs": 1000,
               "id": "cc53db2f-83fe-401e-99c0-898eb5568ffa",
               "notes": "Stomp Mode",
-              "useScreenText": true,
-              "screenText": "Stomp Mode",
+              "useScreenText": false,
+              "screenText": "",
               "useLightControls": false,
               "useRepeater": false
             }
           ],
-          "screenText": "",
-          "useScreenText": false,
+          "screenText": "Stomp Mode",
+          "useScreenText": true,
           "useLightControls": false,
           "lightRGB": [
             255,
@@ -464,14 +456,14 @@
               "rampRateMs": 1000,
               "id": "f473abb4-3f9a-4265-9401-c2e6c4254eeb",
               "notes": "Scene Mode",
-              "useScreenText": true,
-              "screenText": "Scene Mode",
+              "useScreenText": false,
+              "screenText": "",
               "useLightControls": false,
               "useRepeater": false
             }
           ],
-          "screenText": "",
-          "useScreenText": false,
+          "screenText": "Scene Mode",
+          "useScreenText": true,
           "useLightControls": false,
           "lightRGB": [
             255,
@@ -485,10 +477,13 @@
       ]
     }
   },
-  "pcWalkerSequences": {},
+  "pcSequencerSequences": {},
   "midiChannelDevices": {
     "1": "Anagram"
   },
+  "midiInputMappings": [],
+  "ledColorPresets": [],
+  "sysexMessages": {},
   "virtualSwitches": {
     "VirtSW1": {
       "switch1Id": "1",
