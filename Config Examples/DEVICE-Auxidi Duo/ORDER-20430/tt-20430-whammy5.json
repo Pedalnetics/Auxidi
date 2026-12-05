@@ -143,8 +143,8 @@
   "sequences": {},
   "midiChannelDevices": {
     "1": {
-      "name": "Whammy 5 (chart 1-based)",
-      "pcOffset": true
+      "name": "Whammy 5",
+      "pcOffset": false
     }
   },
   "midiInputMappings": [],
