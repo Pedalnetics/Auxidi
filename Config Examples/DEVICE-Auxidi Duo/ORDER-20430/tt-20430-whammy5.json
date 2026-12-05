@@ -1,5 +1,5 @@
 {
-  "dateTimeGenerated": "2026-11-28T18:56:50.079Z",
+  "dateTimeGenerated": "2026-12-05T01:48:21.782Z",
   "settings": {
     "midiChannel": 1,
     "longPressTimeMS": 500,
@@ -143,7 +143,7 @@
   "sequences": {},
   "midiChannelDevices": {
     "1": {
-      "name": "Whammy (chart 1-based)",
+      "name": "Whammy 5 (chart 1-based)",
       "pcOffset": true
     }
   },
@@ -151,80 +151,96 @@
   "ledColorPresets": [],
   "sysexMessages": {},
   "virtualSwitches": {},
-  "name": "Auxidi Duo - Whammy Bypass Walker",
-  "description": "One page; Previous / Next; bypass chart PCs 18-34; MIDI channel 1; saved selection. See accompanying README for first-use behavior.",
+  "name": "Auxidi Duo - Whammy 5 Bypass Walker",
+  "description": "One page; Previous / Next; Classic bypass chart PCs 22-42; MIDI channel 1; saved selection.",
   "pcWalkerSequences": {
     "1626": {
-      "name": "Whammy Bypass 18-34",
+      "name": "Whammy 5 Classic Bypass 22-42",
       "saveIndexAcrossBoots": true,
       "entries": [
         {
-          "pcNumber": 18,
-          "pcText": "Shallow"
-        },
-        {
-          "pcNumber": 19,
-          "pcText": "Deep"
-        },
-        {
-          "pcNumber": 20,
+          "pcNumber": 22,
           "pcText": "+2 octaves"
         },
         {
-          "pcNumber": 21,
+          "pcNumber": 23,
           "pcText": "+1 octave"
         },
         {
-          "pcNumber": 22,
-          "pcText": "-1 octave"
-        },
-        {
-          "pcNumber": 23,
-          "pcText": "-2 octaves"
-        },
-        {
           "pcNumber": 24,
-          "pcText": "Dive Bomb"
+          "pcText": "+5th"
         },
         {
           "pcNumber": 25,
-          "pcText": "Drop Tune"
+          "pcText": "+4th"
         },
         {
           "pcNumber": 26,
-          "pcText": "-1 oct/+1 oct"
+          "pcText": "-2nd"
         },
         {
           "pcNumber": 27,
-          "pcText": "-5th/-4th"
+          "pcText": "-4th"
         },
         {
           "pcNumber": 28,
-          "pcText": "-4th/-3rd"
+          "pcText": "-5th"
         },
         {
           "pcNumber": 29,
-          "pcText": "+5th/+7th"
+          "pcText": "-1 octave"
         },
         {
           "pcNumber": 30,
-          "pcText": "+5th/+6th"
+          "pcText": "-2 octaves"
         },
         {
           "pcNumber": 31,
-          "pcText": "+4th/+5th"
+          "pcText": "Dive Bomb"
         },
         {
           "pcNumber": 32,
-          "pcText": "+3rd/+4th"
+          "pcText": "Deep"
         },
         {
           "pcNumber": 33,
-          "pcText": "flat 3rd/3rd"
+          "pcText": "Shallow"
         },
         {
           "pcNumber": 34,
           "pcText": "+2nd/+3rd"
+        },
+        {
+          "pcNumber": 35,
+          "pcText": "flat 3rd/3rd"
+        },
+        {
+          "pcNumber": 36,
+          "pcText": "+3rd/+4th"
+        },
+        {
+          "pcNumber": 37,
+          "pcText": "+4th/+5th"
+        },
+        {
+          "pcNumber": 38,
+          "pcText": "+5th/+6th"
+        },
+        {
+          "pcNumber": 39,
+          "pcText": "+5th/+7th"
+        },
+        {
+          "pcNumber": 40,
+          "pcText": "-4th/-3rd"
+        },
+        {
+          "pcNumber": 41,
+          "pcText": "-5th/-4th"
+        },
+        {
+          "pcNumber": 42,
+          "pcText": "-1 oct/+1 oct"
         }
       ]
     }
