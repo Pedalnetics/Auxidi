@@ -144,7 +144,7 @@
   "midiChannelDevices": {
     "1": {
       "name": "Whammy 5",
-      "pcOffset": false
+      "pcOffset": true
     }
   },
   "midiInputMappings": [],
