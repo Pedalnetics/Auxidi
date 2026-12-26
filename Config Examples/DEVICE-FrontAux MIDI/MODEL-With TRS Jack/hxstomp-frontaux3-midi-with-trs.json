@@ -1,0 +1,229 @@
+{
+  "name": "HXStomp FrontAux3 MIDI — Factory Default",
+  "description": "For FrontAux3 MIDI with the right-side 1/4-inch TRS jack. Ch 1: left FS4, middle FS5, right tap tempo/hold for tuner. External TRS switches 4 and 5 are preset down/up.",
+  "settings": {
+    "midiChannel": 1,
+    "longPressTimeMS": 500,
+    "screenMode": "disabled",
+    "sdaPin": 2,
+    "sclPin": 3,
+    "screenSizePx": [
+      128,
+      64
+    ],
+    "midiThru": false,
+    "statusScreenAddress": "",
+    "statusScreenExpanderIO": 0,
+    "statusScreenExpanderAddress": "",
+    "statusLedNumber": 0,
+    "ledType": "pixel",
+    "pixelPin": 19,
+    "midiInputPin": 1,
+    "midiOutputPin": 0,
+    "gridConfig": {
+      "rows": 1,
+      "cols": 5
+    },
+    "lockCoreConfig": true,
+    "serialDebug": false,
+    "screenLedBehavior": "postload",
+    "previewLedBrightness": 25,
+    "isSimpleMode": true,
+    "statusLedColorFormat": "RGB"
+  },
+  "switches": {
+    "1": {
+      "pinNumber": 6,
+      "ledNumber": 1,
+      "screenAddress": "",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "position": {
+        "row": 0,
+        "col": 0
+      }
+    },
+    "2": {
+      "pinNumber": 7,
+      "ledNumber": 2,
+      "screenAddress": "",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "position": {
+        "row": 0,
+        "col": 1
+      }
+    },
+    "3": {
+      "pinNumber": 8,
+      "ledNumber": 3,
+      "screenAddress": "",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "position": {
+        "row": 0,
+        "col": 2
+      }
+    },
+    "4": {
+      "pinNumber": 9,
+      "ledNumber": 4,
+      "screenAddress": "",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "position": {
+        "row": 0,
+        "col": 3
+      }
+    },
+    "5": {
+      "pinNumber": 10,
+      "ledNumber": 5,
+      "screenAddress": "",
+      "expanderIO": null,
+      "expanderAddress": "",
+      "position": {
+        "row": 0,
+        "col": 4
+      }
+    }
+  },
+  "pages": [
+    {
+      "pageNumber": 0,
+      "isGlobal": true,
+      "switches": {}
+    },
+    {
+      "pageNumber": 1,
+      "isGlobal": false,
+      "name": "HX Stomp MIDI",
+      "switches": {
+        "1": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Control Change",
+                  "midiChannel": 1,
+                  "number": 52,
+                  "value": 127,
+                  "action": "press",
+                  "notes": "HX Stomp FS4"
+                }
+              ],
+              "useLightControls": true,
+              "lightRGB": [
+                255,
+                0,
+                0
+              ],
+              "lightBrightness": 60
+            }
+          }
+        },
+        "2": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Control Change",
+                  "midiChannel": 1,
+                  "number": 53,
+                  "value": 127,
+                  "action": "press",
+                  "notes": "HX Stomp FS5"
+                }
+              ],
+              "useLightControls": true,
+              "lightRGB": [
+                0,
+                255,
+                0
+              ],
+              "lightBrightness": 60
+            }
+          }
+        },
+        "3": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Control Change",
+                  "midiChannel": 1,
+                  "number": 64,
+                  "value": 127,
+                  "action": "release",
+                  "notes": "Tap Tempo"
+                },
+                {
+                  "commandClass": "Control Change",
+                  "midiChannel": 1,
+                  "number": 68,
+                  "value": 127,
+                  "action": "longPress",
+                  "notes": "Open Tuner"
+                }
+              ],
+              "useLightControls": true,
+              "lightRGB": [
+                0,
+                0,
+                255
+              ],
+              "lightBrightness": 60
+            }
+          }
+        },
+        "4": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Control Change",
+                  "midiChannel": 1,
+                  "number": 72,
+                  "value": 0,
+                  "action": "press",
+                  "notes": "External Switch 4: Previous Preset"
+                }
+              ]
+            }
+          }
+        },
+        "5": {
+          "Steps": {
+            "1": {
+              "commands": [
+                {
+                  "commandClass": "Control Change",
+                  "midiChannel": 1,
+                  "number": 72,
+                  "value": 127,
+                  "action": "press",
+                  "notes": "External Switch 5: Next Preset"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "lightRGB": [
+        255,
+        0,
+        0
+      ],
+      "lightBrightness": 35
+    }
+  ],
+  "sequences": {},
+  "pcSequencerSequences": {},
+  "midiChannelDevices": {
+    "1": {
+      "name": "Line 6 HX Stomp",
+      "pcOffset": false
+    }
+  },
+  "virtualSwitches": {}
+}
